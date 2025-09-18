@@ -111,3 +111,11 @@ The result is that your iPhone sends location data whether you’re moving or st
 Apple’s traffic is highly susceptible to correlation across requests. Analytics data is usually sent in batches by background daemons, which means requests often share near-identical timestamps. For example, `/pds/pd` and `/au` are almost always transmitted within milliseconds of each other, and their GPS coordinates and timestamps can be matched to link app usage with a specific route.
 
 Beyond timing, every request carries device fingerprints - locale, iOS version, user agent, and IP address. Combined with the set of installed apps (which Apple already knows for each account), these details form a unique device profile. Even if Apple labels traffic as _“anonymous,”_ the mix of app usage, device metadata, and network identifiers makes it straightforward to connect requests back to an individual user.
+
+
+> **TODO**:
+>
+> - Cross service correlation: Other Apple system services, possibly authenticated, are sent from the same IP address and may contain information that could be matched to the "anonymous" data.
+> - App uniqueness: Poll on app-install combinations to demonstrate how uniquely idenntifying they are within a given population or IP range.
+> - Perspective of a network adversary: How much can an ISP glean from use the traffic patterns and sizes. Train a ML model. (DEAD! ML model doesn't work for motion activity due to batching and delays. Instead, we can tell _how much_ a user has moved)
+> - Match paths together based on start/end points for a multi-day movement report
