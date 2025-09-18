@@ -1,3 +1,3 @@
-- [Location privacy protection method based on social network platform](https://www.sciencedirect.com/science/article/abs/pii/S0167404825003001
+- [Location privacy protection method based on social network platform](https://www.sciencedirect.com/science/article/abs/pii/S0167404825003001)
 - [https://ieeexplore.ieee.org/document/5958033](https://ieeexplore.ieee.org/document/5958033)
 - [Unique in the Crowd: The privacy bounds of human mobility](https://www.nature.com/articles/srep01376)
