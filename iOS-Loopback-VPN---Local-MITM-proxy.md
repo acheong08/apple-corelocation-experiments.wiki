@@ -6,7 +6,7 @@ Therefore, I decided to investigate how these local MITM apps worked and write u
 Referenced material:
 - [VPN Profiles and Network Extensions](https://kean.blog/post/vpn-configuration-manager)
 - [iOS Packet Tunnel Provider with Local On-Device Server](https://stackoverflow.com/questions/64490125/ios-packet-tunnel-provider-with-local-on-device-server)
-- [Swift NIO HTTPS Proxying]
+- [Swift NIO HTTPS Proxying](https://stackoverflow.com/questions/77301272/established-the-vpn-connection-for-network-sniffer)
 - [NEPacketTunnelProvider Sniffer iOS](https://stackoverflow.com/questions/52476665/nepackettunnelprovider-sniffer-ios/)
 
 None of the solutions found were complete, but they paint a clear architecture.
