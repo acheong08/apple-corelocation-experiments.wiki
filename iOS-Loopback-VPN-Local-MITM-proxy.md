@@ -86,3 +86,5 @@ Some things to note:
 - **Do not** write the proxy server in Swift. There is a distinct lack of libraries & you'll be forced to handle a lot of parsing, certificate generation, and SNI sniffing yourself
 - Network extensions are not allowed to spawn subprocesses, so embedding mitmproxy itself is not viable. Instead use something like Rust or Golang and compile to a C archive
 - You must use App Groups to share preferences and data between the main app and network extension
+
+Code: https://git.duti.dev/luddite.dev/LocationCollector
