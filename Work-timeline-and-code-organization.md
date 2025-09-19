@@ -69,4 +69,5 @@ This paper proposes API hijacking as a means of spoofing location while maintain
 
 ## To Do
 
-- 
+- Complete user study user interface
+- Apply de-anonymization techniques from papers onto simulated Apple data (GeoLife+ dataset)
