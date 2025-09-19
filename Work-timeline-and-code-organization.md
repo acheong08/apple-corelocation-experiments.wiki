@@ -38,12 +38,18 @@ _Why this didn't work_:
 - Seemingly deliberate privacy measures by Apple (noise from other endpoints)
 - I'm not great at machine learning and it would've taken too long
 
+Code for shortcut automation logging: https://github.com/acheong08/apple-corelocation-experiments/tree/main/data-collection/ios-shortcut-logger
+
 **Analytics endpoints**
 
 After being able to decode ARPC, I noticed some interesting binary blobs. These turned out to be highly invasive analytics. Further information [here](https://github.com/acheong08/apple-corelocation-experiments/wiki/Privacy-Settings-and-Observed-Traffic).
 
 _Code_:
 - Data decoding and visualization for [paths](https://github.com/acheong08/apple-corelocation-experiments/blob/main/data-analysis/pds-map.sh) and [apps](https://github.com/acheong08/apple-corelocation-experiments/blob/main/data-analysis/au-map.sh)
+
+**Update patterns of the location database**
+
+[More info here](https://github.com/acheong08/apple-corelocation-experiments/wiki/Update-patterns-of-Apple's-location-database)
 
 **User study and local data collection**
 
