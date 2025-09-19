@@ -57,3 +57,14 @@ One major pain point with mitmproxy is that all data gets sent remotely, and the
 
 [User study proposal](https://github.com/acheong08/apple-corelocation-experiments/wiki/%5BWIP%5D-User-Study-Proposal), contains more details on the app flow of data collection and questions asked.
 
+**Study on de-anonymization**
+
+Rather than dealing with primary data collection and the privacy concerns that come with it, we can simulate using real or synthetic mobility data. More details can be found [on this page](https://github.com/acheong08/apple-corelocation-experiments/wiki/Simulating-iOS-location-services-and-analytics-usage). 
+
+Interesting papers read on topic:
+- [Location privacy protection method based on social network platform](https://www.sciencedirect.com/science/article/abs/pii/S0167404825003001):
+This paper proposes API hijacking as a means of spoofing location while maintaining the usefulness of location-based services. This can be done through our existing iOS VPN.
+- [Quantifying Location Privacy](https://ieeexplore.ieee.org/document/5958033) provides a mathematical framework for formalizing a potential attacker's performance
+- [Unique in the Crowd: The privacy bounds of human mobility](https://www.nature.com/articles/srep01376): Exactly what we are looking for: A study on de-anonymizing location traces. Mathematically proves that "the uniqueness of mobility traces decays approximately as the 1/10 power of their resolution". 
+
+## To Do
