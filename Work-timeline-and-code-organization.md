@@ -69,6 +69,9 @@ One major pain point with mitmproxy is that all data gets sent remotely, and the
 
 [User study proposal](https://github.com/acheong08/apple-corelocation-experiments/wiki/%5BWIP%5D-User-Study-Proposal), contains more details on the app flow of data collection and questions asked.
 
+Reference papers:
+- [Exploring uninformed consent to privacy policies: A neutralization perspective](https://www.sciencedirect.com/science/article/pii/S0167404825000859)
+
 **Study on de-anonymization**
 
 Rather than dealing with primary data collection and the privacy concerns that come with it, we can simulate using real or synthetic mobility data. More details can be found [on this page](https://github.com/acheong08/apple-corelocation-experiments/wiki/Simulating-iOS-location-services-and-analytics-usage). 
