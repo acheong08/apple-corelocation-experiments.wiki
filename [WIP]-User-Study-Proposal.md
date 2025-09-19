@@ -62,7 +62,7 @@ Clarify --> CompCheck
 - Email for communication
 - Demographics for ensuring dataset diversity
 
-Checklist of risks to be addressed in ethics applications:
+## Checklist of risks to be addressed in ethics applications:
 - How could data subjects be identified by the researchers or others?
     - Survey responses will be tagged with a randomly generated identifier and aggregated such that it is not tied to an individual.
     - Identification would require matching responses with public posts on the topic
