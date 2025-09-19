@@ -51,6 +51,12 @@ _Code_:
 
 [More info here](https://github.com/acheong08/apple-corelocation-experiments/wiki/Update-patterns-of-Apple's-location-database)
 
+We observe a normal distribution of changes per location and a 1.0 standard deviation of distance changed. We hypothesize that differential privacy measures are used for the oscillation of points but without a ground truth (access point that we control), it is difficult to tell.
+
+Code for visualization can be found [here](https://github.com/acheong08/apple-corelocation-experiments/tree/main/data-analysis/tile-analysis).
+
+An authentication system is used to prevent abuse, not tied to an Apple account. It works by first using reported known access points, and ensuring that a sufficient number of them are within range of what is in the database. Then, without relying on user reported data, multilateration of new access points can be done using stored data alone. For each access point, user reports can then be aggregated to adjust for accuracy. This is why [cmd/fakeloc](https://github.com/acheong08/apple-corelocation-experiments/blob/main/cmd/fakeloc/main.go) did not work - it did not account for expected surrounding APs in the spoofed location.
+
 **User study and local data collection**
 
 One major pain point with mitmproxy is that all data gets sent remotely, and the server decides whether to decrypt them or not. For a larger user study, this is not feasible due to privacy and security concerns. One alternative is to develop a VPN like [Charles Proxy](https://www.charlesproxy.com/) or [Fiddler](https://www.telerik.com/fiddler) that collects everything on device. This was difficult for many reasons, the primary one being the complete lack of documentation and open source examples. However, I did end up getting it working.
